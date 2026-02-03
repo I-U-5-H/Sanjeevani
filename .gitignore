@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+
+# Build artifacts
+dist/
+build/
+*.egg-info/
+
+# specific to this project
+sanjeevani.db
+
+# Environment variables
+.env
+
+# Logs and system files
+*.log
+.DS_Store
+Thumbs.db

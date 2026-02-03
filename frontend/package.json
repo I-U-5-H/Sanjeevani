@@ -1,0 +1,37 @@
+{
+    "name": "sanjeevani-frontend",
+    "private": true,
+    "version": "0.0.0",
+    "type": "module",
+    "scripts": {
+        "dev": "vite",
+        "build": "vite build",
+        "lint": "eslint .",
+        "preview": "vite preview"
+    },
+    "dependencies": {
+        "axios": "^1.6.0",
+        "clsx": "^2.1.0",
+        "leaflet": "^1.9.4",
+        "lucide-react": "^0.300.0",
+        "react": "^18.2.0",
+        "react-dom": "^18.2.0",
+        "react-leaflet": "^4.2.1",
+        "react-router-dom": "^6.21.0",
+        "socket.io-client": "^4.7.2",
+        "tailwind-merge": "^2.2.0"
+    },
+    "devDependencies": {
+        "@types/react": "^18.2.0",
+        "@types/react-dom": "^18.2.0",
+        "@vitejs/plugin-react": "^4.0.0",
+        "autoprefixer": "^10.4.16",
+        "eslint": "^8.50.0",
+        "eslint-plugin-react": "^7.33.0",
+        "eslint-plugin-react-hooks": "^4.6.0",
+        "eslint-plugin-react-refresh": "^0.4.0",
+        "postcss": "^8.4.31",
+        "tailwindcss": "^3.3.0",
+        "vite": "^4.4.0"
+    }
+}
